@@ -1,0 +1,64 @@
+# ============================================================
+# AI Hub — .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment Variables ---
+.env
+!.env.example
+
+# --- Database ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Uploads ---
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Node (se futuramente usar build tools) ---
+node_modules/
+npm-debug.log*

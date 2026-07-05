@@ -1,0 +1,40 @@
+# ============================================================
+# AI Hub — Dependências Python
+# Instale com: pip install -r requirements.txt
+# ============================================================
+
+# --- Framework Web ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# --- Banco de Dados ---
+sqlalchemy==2.0.30
+aiosqlite==0.20.0          # Driver async para SQLite
+alembic==1.13.1            # Migrations (pronto para PostgreSQL)
+# asyncpg==0.29.0          # Driver async para PostgreSQL (descomente para produção)
+
+# --- Autenticação & Segurança ---
+python-jose[cryptography]==3.3.0   # JWT
+passlib[bcrypt]==1.7.4              # Hash de senha (mantido por compatibilidade)
+python-multipart==0.0.9             # Upload de arquivos (form data)
+
+# --- Validação ---
+pydantic==2.7.1
+pydantic-settings==2.3.1
+email-validator==2.1.1
+
+# --- Google Gemini AI ---
+google-genai>=0.8.0
+
+# --- Processamento de Arquivos ---
+pypdf2==3.0.1              # Leitura de PDF
+python-docx==1.1.2         # Leitura de DOCX
+aiofiles==23.2.1           # I/O assíncrono de arquivos
+
+# --- Utilitários ---
+python-dotenv==1.0.1
+httpx==0.27.0              # Cliente HTTP async
+tenacity==8.3.0            # Retry logic
+
+# --- CORS ---
+# Já incluso no FastAPI via starlette
